@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="400" viewBox="0 0 1058 400">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#263548}.title{font-size:15px;font-weight:bold}.label{font-size:11px}.num{font-size:16px;font-weight:bold}.small{font-size:10px;fill:#687789}</style>
+<text class="title" x="34" y="28">Baseline · undersampling</text>
+<rect x="34" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,62.0%)"/>
+<text class="num" x="84.0" y="105.0" text-anchor="middle">87,799</text>
+<rect x="134" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.7%)"/>
+<text class="num" x="184.0" y="105.0" text-anchor="middle">766</text>
+<rect x="234" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.4%)"/>
+<text class="num" x="284.0" y="105.0" text-anchor="middle">1,559</text>
+<rect x="34" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.7%)"/>
+<text class="num" x="84.0" y="205.0" text-anchor="middle">648</text>
+<rect x="134" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.5%)"/>
+<text class="num" x="184.0" y="205.0" text-anchor="middle">1,186</text>
+<rect x="234" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.9%)"/>
+<text class="num" x="284.0" y="205.0" text-anchor="middle">209</text>
+<rect x="34" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,96.9%)"/>
+<text class="num" x="84.0" y="305.0" text-anchor="middle">356</text>
+<rect x="134" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,96.6%)"/>
+<text class="num" x="184.0" y="305.0" text-anchor="middle">1,038</text>
+<rect x="234" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,87.6%)"/>
+<text class="num" x="284.0" y="305.0" text-anchor="middle">23,490</text>
+<text class="small" x="84.0" y="366" text-anchor="middle">Non-DoH</text>
+<text class="small" x="184.0" y="366" text-anchor="middle">Benign</text>
+<text class="small" x="284.0" y="366" text-anchor="middle">Malicious</text>
+<text class="title" x="364" y="28">Full capped fit · unweighted</text>
+<rect x="364" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,62.0%)"/>
+<text class="num" x="414.0" y="105.0" text-anchor="middle">89,203</text>
+<rect x="464" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.9%)"/>
+<text class="num" x="514.0" y="105.0" text-anchor="middle">253</text>
+<rect x="564" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.7%)"/>
+<text class="num" x="614.0" y="105.0" text-anchor="middle">668</text>
+<rect x="364" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.7%)"/>
+<text class="num" x="414.0" y="205.0" text-anchor="middle">812</text>
+<rect x="464" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.6%)"/>
+<text class="num" x="514.0" y="205.0" text-anchor="middle">1,113</text>
+<rect x="564" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,97.0%)"/>
+<text class="num" x="614.0" y="205.0" text-anchor="middle">118</text>
+<rect x="364" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,96.8%)"/>
+<text class="num" x="414.0" y="305.0" text-anchor="middle">540</text>
+<rect x="464" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,97.0%)"/>
+<text class="num" x="514.0" y="305.0" text-anchor="middle">56</text>
+<rect x="564" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,87.5%)"/>
+<text class="num" x="614.0" y="305.0" text-anchor="middle">24,288</text>
+<text class="small" x="414.0" y="366" text-anchor="middle">Non-DoH</text>
+<text class="small" x="514.0" y="366" text-anchor="middle">Benign</text>
+<text class="small" x="614.0" y="366" text-anchor="middle">Malicious</text>
+<text class="title" x="694" y="28">Full capped fit · class weighted</text>
+<rect x="694" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,62.0%)"/>
+<text class="num" x="744.0" y="105.0" text-anchor="middle">88,185</text>
+<rect x="794" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.8%)"/>
+<text class="num" x="844.0" y="105.0" text-anchor="middle">569</text>
+<rect x="894" y="50" width="98" height="98" rx="5" fill="hsl(211,52%,96.5%)"/>
+<text class="num" x="944.0" y="105.0" text-anchor="middle">1,370</text>
+<rect x="694" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.7%)"/>
+<text class="num" x="744.0" y="205.0" text-anchor="middle">633</text>
+<rect x="794" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.5%)"/>
+<text class="num" x="844.0" y="205.0" text-anchor="middle">1,253</text>
+<rect x="894" y="150" width="98" height="98" rx="5" fill="hsl(211,52%,96.9%)"/>
+<text class="num" x="944.0" y="205.0" text-anchor="middle">157</text>
+<rect x="694" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,96.9%)"/>
+<text class="num" x="744.0" y="305.0" text-anchor="middle">267</text>
+<rect x="794" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,96.8%)"/>
+<text class="num" x="844.0" y="305.0" text-anchor="middle">407</text>
+<rect x="894" y="250" width="98" height="98" rx="5" fill="hsl(211,52%,87.4%)"/>
+<text class="num" x="944.0" y="305.0" text-anchor="middle">24,210</text>
+<text class="small" x="744.0" y="366" text-anchor="middle">Non-DoH</text>
+<text class="small" x="844.0" y="366" text-anchor="middle">Benign</text>
+<text class="small" x="944.0" y="366" text-anchor="middle">Malicious</text>
+<text class="small" x="16" y="203" transform="rotate(-90 16,203)" text-anchor="middle">Actual class · rows</text>
+<text class="small" x="529.0" y="392" text-anchor="middle">Predicted class · columns</text>
+</svg>

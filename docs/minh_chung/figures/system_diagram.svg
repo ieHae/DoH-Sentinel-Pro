@@ -1,0 +1,55 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='470' viewBox='0 0 1920 470'>
+<rect width='100%' height='100%' fill='white'/>
+<defs><marker id='arrow' markerWidth='10' markerHeight='10' refX='8' refY='3' orient='auto'><path d='M0,0 L0,6 L9,3 z' fill='#34495e'/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17202a}.head{font-size:19px;font-weight:bold}.body{font-size:15px}.note{font-size:14px;fill:#566573}</style>
+<rect x='30' y='80' width='210' height='100' rx='12' fill='#eaf2f8' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='135.0' y='114' text-anchor='middle'>Four source CSVs</text>
+<text class='body' x='135.0' y='142' text-anchor='middle'>Raw row IDs + labels</text>
+<rect x='290' y='80' width='220' height='100' rx='12' fill='#e8f8f5' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='400.0' y='114' text-anchor='middle'>Saved Layer 1 predictions</text>
+<text class='body' x='400.0' y='142' text-anchor='middle'>Phase-5 seed-1 holdout</text>
+<text class='body' x='400.0' y='163' text-anchor='middle'>per architecture</text>
+<rect x='560' y='80' width='230' height='100' rx='12' fill='#fcf3cf' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='675.0' y='114' text-anchor='middle'>Frozen Layer 1 gate</text>
+<text class='body' x='675.0' y='142' text-anchor='middle'>Phase-5 seed-1 test IDs;</text>
+<text class='body' x='675.0' y='163' text-anchor='middle'>exact 34-predictor join</text>
+<rect x='840' y='80' width='220' height='100' rx='12' fill='#e8f8f5' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='950.0' y='114' text-anchor='middle'>Layer 2 partitions</text>
+<text class='body' x='950.0' y='142' text-anchor='middle'>Existing candidate/test IDs;</text>
+<text class='body' x='950.0' y='163' text-anchor='middle'>fit/validation split</text>
+<rect x='1110' y='140' width='230' height='100' rx='12' fill='#f5eef8' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='1225.0' y='174' text-anchor='middle'>Fit only</text>
+<text class='body' x='1225.0' y='202' text-anchor='middle'>Impute / IQR / scale;</text>
+<text class='body' x='1225.0' y='223' text-anchor='middle'>train balancing or weights</text>
+<rect x='1110' y='20' width='230' height='85' rx='12' fill='#e8f8f5' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='1225.0' y='54' text-anchor='middle'>Validation</text>
+<text class='body' x='1225.0' y='82' text-anchor='middle'>Select config and</text>
+<text class='body' x='1225.0' y='103' text-anchor='middle'>best-loss checkpoint</text>
+<rect x='1410' y='80' width='210' height='100' rx='12' fill='#fdebd0' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='1515.0' y='114' text-anchor='middle'>Fixed test</text>
+<text class='body' x='1515.0' y='142' text-anchor='middle'>5 predictions per model;</text>
+<text class='body' x='1515.0' y='163' text-anchor='middle'>no selection / resampling</text>
+<rect x='1680' y='80' width='210' height='100' rx='12' fill='#eaf2f8' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='1785.0' y='114' text-anchor='middle'>Reproduced outputs</text>
+<text class='body' x='1785.0' y='142' text-anchor='middle'>Metrics from predictions;</text>
+<text class='body' x='1785.0' y='163' text-anchor='middle'>Tables 1–15, Figures 1–10</text>
+<rect x='840' y='300' width='220' height='100' rx='12' fill='#f2f3f4' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='950.0' y='334' text-anchor='middle'>Reference branch</text>
+<text class='body' x='950.0' y='362' text-anchor='middle'>Printed tables/matrices</text>
+<text class='body' x='950.0' y='383' text-anchor='middle'>kept separately</text>
+<rect x='1410' y='300' width='210' height='100' rx='12' fill='#f2f3f4' stroke='#34495e' stroke-width='2'/>
+<text class='head' x='1515.0' y='334' text-anchor='middle'>Comparison</text>
+<text class='body' x='1515.0' y='362' text-anchor='middle'>Same-definition deltas;</text>
+<text class='body' x='1515.0' y='383' text-anchor='middle'>metric caveats retained</text>
+<line x1='240' y1='130' x2='290' y2='130' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='510' y1='130' x2='560' y2='130' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='790' y1='130' x2='840' y2='130' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1060' y1='130' x2='1110' y2='185' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1225' y1='140' x2='1225' y2='105' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1340' y1='180' x2='1410' y2='130' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1620' y1='130' x2='1680' y2='130' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='950' y1='180' x2='950' y2='300' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1060' y1='350' x2='1410' y2='350' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<line x1='1785' y1='180' x2='1515' y2='300' stroke='#34495e' stroke-width='2.5' marker-end='url(#arrow)'/>
+<text class='note' x='960' y='445' text-anchor='middle'>Phase 6 is the final project experiment; exact author reproduction is claimed only where independently verified.</text>
+</svg>

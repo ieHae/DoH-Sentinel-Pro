@@ -1,0 +1,5 @@
+﻿Dataset,Class,CSV rows
+Layer 1,DoH,269643
+Layer 1,nonDoH,897493
+Layer 2,Benign,19807
+Layer 2,Malicious,249836

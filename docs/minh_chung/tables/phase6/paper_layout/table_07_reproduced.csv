@@ -1,0 +1,6 @@
+﻿Layer (Type),Output shape,Num. parameters
+Input (InputLayer),"(None, 1, 28)",0
+bidirectional (Bidirectional),"(None, 1, 60)",14160
+bidirectional1 (Bidirectional),"(None, 60)",21840
+dense1 (Dense),"(None, 2)",122
+activation1 (Activation),"(None, 2)",0

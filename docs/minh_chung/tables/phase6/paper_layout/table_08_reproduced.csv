@@ -1,0 +1,7 @@
+﻿Layer (Type),Output shape,Num. parameters
+Input (InputLayer),"(None, 1, 28)",0
+gru (GRU),"(None, 1, 30)",5400
+dropout (Dropout),"(None, 1, 30)",0
+gru1 (GRU),"(None, 30)",5580
+dropout1 (Dropout),"(None, 30)",0
+dense (Dense),"(None, 2)",62

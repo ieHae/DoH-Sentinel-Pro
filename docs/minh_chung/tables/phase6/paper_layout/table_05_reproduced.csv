@@ -1,0 +1,7 @@
+﻿Layer (Type),Output shape,Num. parameters
+Input (InputLayer),"(None, 1, 28)",0
+lstm1 (LSTM),"(None, 30)",7080
+dropout2 (Dropout),"(None, 30)",0
+dense2 (Dense),"(None, 30)",930
+dropout3 (Dropout),"(None, 30)",0
+dense3 (Dense),"(None, 2)",62

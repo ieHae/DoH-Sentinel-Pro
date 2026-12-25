@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141e2b">
+  <title>DoH Sentinel · Phân tích và giám sát mạng</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-mark">DS</span><span><b>DoH Sentinel</b><small>AN NINH MẠNG</small></span></a>
+  <div class="nav-caption">KHÔNG GIAN LÀM VIỆC</div>
+  <nav class="primary-nav" aria-label="Điều hướng chính">
+    <button class="nav active" data-page="overview"><span>⌂</span> Tổng quan</button>
+    <button class="nav" data-page="monitor"><span>◉</span> Giám sát mạng</button>
+    <button class="nav" data-page="analyze"><span>⌁</span> Phân tích dữ liệu</button>
+    <button class="nav" data-page="alerts"><span>△</span> Cảnh báo bảo mật <em id="alertBadge">0</em></button>
+    <button class="nav" data-page="history"><span>◷</span> Lịch sử phân tích</button>
+  </nav>
+  <div class="research-group">
+    <button id="researchToggle" class="nav-group-toggle" type="button" aria-expanded="false" aria-controls="researchNav"><span>▦</span> Nghiên cứu <b aria-hidden="true">⌄</b></button>
+    <nav id="researchNav" class="research-nav" aria-label="Công cụ nghiên cứu" hidden>
+      <button class="nav nav-sub" data-page="compare"><span>⇄</span> So sánh mô hình</button>
+      <button class="nav nav-sub" data-page="research"><span>⌘</span> Kết quả thực nghiệm</button>
+      <button class="nav nav-sub" data-page="management"><span>⚙</span> Quản lý mô hình / dữ liệu</button>
+    </nav>
+  </div>
+  <div class="sidebar-bottom"><span class="status-dot"></span> Bộ máy suy luận cục bộ <small>TensorFlow <span id="tfVersion">2.4.1</span> · CPU</small></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb"><span>DoH Sentinel</span><b>/</b><strong id="pageTitle">Tổng quan</strong></div><div class="top-actions"><span class="local-pill"><i></i> XỬ LÝ TẠI MÁY</span><span class="avatar">DT</span></div></header>
+  <nav id="contextNav" class="context-nav" aria-label="Điều hướng trong mục" hidden></nav>
+  <section id="view" class="view"><div class="loading-page">Đang tải không gian làm việc…</div></section>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body></html>

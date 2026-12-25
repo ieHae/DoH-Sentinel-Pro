@@ -1,0 +1,7 @@
+﻿Tầng,Biến thể,Fit,Validation,Epoch tốt nhất,Epoch chạy
+1,baseline_undersample,60000,116977,12,12
+1,full_unweighted,120000,116977,11,12
+1,full_class_weighted_candidate,120000,116977,11,12
+2,baseline_undersample,31650,27089,6,9
+2,full_unweighted,105825,27089,12,12
+2,full_class_weighted_candidate,105825,27089,6,9

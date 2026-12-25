@@ -1,0 +1,6 @@
+﻿Model,Optimizer,LR,Batch,Dropout,Cân bằng,Mục tiêu mỗi lớp,Scaler,Val Macro-F1
+fcn,nadam,0.001,64,0.3,oversample,6000,minmax_iqr,0.916807090330134
+lstm,nadam,0.0005,64,0.5,class_weight,,robust_iqr,0.9473525202734934
+bilstm,nadam,0.0005,64,0.5,class_weight,,robust_iqr,0.9721275282355216
+gru,nadam,0.001,64,0.3,oversample,6000,minmax_iqr,0.9608569189355785
+deeprnn,nadam,0.0005,64,0.5,class_weight,,robust_iqr,0.9515838220044164

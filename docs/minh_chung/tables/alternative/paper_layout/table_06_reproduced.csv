@@ -1,0 +1,7 @@
+﻿Layer (Type),Output shape,Num. parameters
+Input (InputLayer),"(None, 1, 28)",0
+bilstm_sequence (Bidirectional),"(None, 1, 60)",14160
+dropout_2021_rate (Dropout),"(None, 1, 60)",0
+bilstm_final (Bidirectional),"(None, 60)",21840
+logits (Dense),"(None, 2)",122
+output (Activation),"(None, 2)",0

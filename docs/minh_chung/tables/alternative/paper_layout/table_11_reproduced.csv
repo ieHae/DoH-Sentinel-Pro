@@ -1,0 +1,5 @@
+﻿Layer (Type),Output shape,Num. parameters
+Input (InputLayer),"(None, 1, 28)",0
+simplernn3 (SimpleRNN),"(None, 1, 20)",980
+simplernn4 (SimpleRNN),"(None, 20)",820
+simplernn5 (Dense),"(None, 2)",42

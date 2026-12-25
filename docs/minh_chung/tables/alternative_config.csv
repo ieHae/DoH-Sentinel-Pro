@@ -1,0 +1,6 @@
+﻿Model,Feature,Optimizer,LR,Batch,Dropout,Cân bằng,Seed,Giới hạn epoch,Epoch tốt nhất,Val Macro-F1
+fcn,26,adam,0.001,64,0.5,class_weight,3040,100,45,0.934715229039229
+lstm,28,adam,0.001,10,0.5,class_weight,2052,100,33,0.9959616345085567
+bilstm,28,adam,0.001,80,0.5,class_weight,2066,100,56,0.9969712235660517
+gru,28,adam,0.001,80,0.5,class_weight,2082,100,95,0.9954568399798082
+deeprnn,28,adam,0.001,64,0.5,class_weight,2100,100,97,0.9974760222110045
